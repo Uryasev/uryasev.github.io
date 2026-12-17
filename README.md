@@ -1,23 +1,26 @@
-# stanuryasev.github.io — Stan Uryasev's website
+# uryasev.github.io — Stan Uryasev's website
 
 The personal/academic website of **Prof. Stan Uryasev** (Applied Mathematics and
 Statistics, Stony Brook University), being migrated from WordPress to GitHub Pages.
 
 It is **plain HTML + CSS** (no build step). Because the repository is named
-`stanuryasev.github.io`, GitHub Pages serves it at the **root** of the account:
+`uryasev.github.io`, GitHub Pages serves it at the **root** of the account:
 
 ```
-https://stanuryasev.github.io/
+https://uryasev.github.io/
 ```
 
 ## Structure
 
 ```
-stanuryasev.github.io/
+uryasev.github.io/
 ├── index.html                  → Home (Research)
 ├── publications/index.html     → Publications        (placeholder)
 ├── qf-summary/index.html       → QF Summary          (placeholder)
 ├── courses/index.html          → Courses             (placeholder)
+├── drawdown/                   → Drawdown Beta tables (data in drawdown/data/*.json)
+├── internships/index.html      → Quant internships list (generated — see MAINTENANCE.md)
+├── seminars/index.html         → Joint QF-STAT PhD Webinars
 ├── conferences/
 │   ├── index.html              → Conferences & Seminars (listing)
 │   └── uryasev70/              → Uryasev70 conference (full site)
@@ -45,12 +48,11 @@ All pages share `/assets/main.css`, so editing it re-themes the whole site at on
 
 ## Publishing to GitHub Pages
 
-1. Create a GitHub account (or organization) named **`uryasev`**.
-2. Create a repository named **exactly** `stanuryasev.github.io`.
-3. Push the contents of this folder to the default branch (e.g. `main`), keeping
-   `index.html` at the repo root.
-4. Settings → Pages → Source: **Deploy from a branch**, branch `main`, folder `/ (root)`.
-5. The site goes live at `https://stanuryasev.github.io/` within a minute or two.
+This is already set up: Pages deploys the `main` branch from `/ (root)`, and a push
+goes live at <https://uryasev.github.io/> within a minute or two.
+
+See **[MAINTENANCE.md](MAINTENANCE.md)** for how the pages are edited, which of them
+are generated rather than written by hand, and what breaks easily.
 
 To use a custom domain later (e.g. a stonybrook.edu subdomain), add a `CNAME` file with the
 domain and configure DNS, then set it under Settings → Pages.
@@ -67,7 +69,7 @@ domain and configure DNS, then set it under Settings → Pages.
 ## Local preview
 
 ```bash
-cd stanuryasev.github.io
+cd uryasev.github.io
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
