@@ -118,7 +118,7 @@
             var parts = [];
             if (wantType || wantDeg || wantLoc) {
                 parts.push(firms + (firms === 1 ? ' firm' : ' firms'));
-                parts.push(roles + (roles === 1 ? ' role' : ' roles') + ' open');
+                parts.push(roles + (roles === 1 ? ' role' : ' roles') + ' listed');
             }
             count.textContent = parts.join(', ');
         }
